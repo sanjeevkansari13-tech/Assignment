@@ -45,7 +45,7 @@ const props = defineProps({
           typeof header === "object" &&
           header.hasOwnProperty("title") &&
           header.hasOwnProperty("key") &&
-          header.hasOwnProperty("type")
+          header.hasOwnProperty("type") 
       );
     },
   },
