@@ -19,7 +19,7 @@
                 :model-value="formattedDate(editableValues[header.key])"
                 readonly
                 variant="underlined"
-                density="compact"
+                density="compact" 
                 hide-details
               ></v-text-field>
             </template>
